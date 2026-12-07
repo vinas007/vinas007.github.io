@@ -7,7 +7,7 @@ I am a Full-Stack Software Developer interested in building practical, user-focu
 
 ## 🌐 Live Portfolio
 
-**[Visit My Portfolio](https://vinas007.github.io/okpe-emmanuel-portfolio/)**
+**[Visit My Portfolio](https://vinas007.github.io/)**
 
 ## 👨‍💻 About
 
